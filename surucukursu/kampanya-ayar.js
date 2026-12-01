@@ -1,0 +1,1 @@
+window.kampanyaAyarlari={enabled:true,heading:'Eylül Ayı Son Kayıt Tarihi',day:'10',month:'Eylül',description:'Ehliyet yolculuğuna bugün başla!',register:'Kayıt Ol',whatsapp:'WhatsApp Bilgi Al',phone:''};
